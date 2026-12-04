@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
+
+# Optional large raw downloads
+data/raw/WA_Fn-UseC_-HR-Employee-Attrition.csv

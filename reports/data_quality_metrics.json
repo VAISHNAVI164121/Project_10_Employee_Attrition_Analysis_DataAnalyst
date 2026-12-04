@@ -1,0 +1,19 @@
+{
+  "raw_row_count": 402,
+  "duplicate_employee_rows_removed": 1,
+  "missing_or_invalid_tenure_count": 2,
+  "negative_or_zero_salary_fixed": 1,
+  "iqr_salary_outliers_flagged": 1,
+  "iqr_lower_fence": 0.0,
+  "iqr_upper_fence": 27831.75,
+  "single_employee_departments": [
+    "Legal & Compliance"
+  ],
+  "small_sample_departments": [
+    "Legal & Compliance"
+  ],
+  "clean_row_count": 401,
+  "missing_values_by_column": {
+    "YearsAtCompany": 2
+  }
+}

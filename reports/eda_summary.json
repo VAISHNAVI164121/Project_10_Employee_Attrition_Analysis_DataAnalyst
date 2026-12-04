@@ -1,0 +1,303 @@
+{
+  "kpis": {
+    "total_employees": 401,
+    "attrited_employees": 86,
+    "retained_employees": 315,
+    "attrition_rate_pct": 21.45,
+    "avg_monthly_income_all": 8539.26,
+    "avg_monthly_income_attrited": 7592.85,
+    "avg_monthly_income_retained": 8797.65,
+    "avg_tenure_years": 5.42,
+    "overtime_share_pct": 29.93
+  },
+  "by_department": [
+    {
+      "group": "Legal & Compliance",
+      "total_employees": 1,
+      "attrited_employees": 1,
+      "retained_employees": 0,
+      "attrition_rate_pct": 100.0,
+      "avg_monthly_income": 7800.0,
+      "median_monthly_income": 7800.0,
+      "small_sample_flag": 1
+    },
+    {
+      "group": "Sales",
+      "total_employees": 130,
+      "attrited_employees": 33,
+      "retained_employees": 97,
+      "attrition_rate_pct": 25.38,
+      "avg_monthly_income": 8980.12,
+      "median_monthly_income": 6388.5,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Human Resources",
+      "total_employees": 22,
+      "attrited_employees": 5,
+      "retained_employees": 17,
+      "attrition_rate_pct": 22.73,
+      "avg_monthly_income": 10209.14,
+      "median_monthly_income": 8932.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Research & Development",
+      "total_employees": 248,
+      "attrited_employees": 47,
+      "retained_employees": 201,
+      "attrition_rate_pct": 18.95,
+      "avg_monthly_income": 8163.02,
+      "median_monthly_income": 6538.0,
+      "small_sample_flag": 0
+    }
+  ],
+  "by_tenure_band": [
+    {
+      "group": "0-1 Years",
+      "total_employees": 121,
+      "attrited_employees": 33,
+      "retained_employees": 88,
+      "attrition_rate_pct": 27.27,
+      "avg_monthly_income": 8534.54,
+      "median_monthly_income": 7034.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "2-5 Years",
+      "total_employees": 136,
+      "attrited_employees": 32,
+      "retained_employees": 104,
+      "attrition_rate_pct": 23.53,
+      "avg_monthly_income": 8620.76,
+      "median_monthly_income": 6101.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "6-10 Years",
+      "total_employees": 68,
+      "attrited_employees": 7,
+      "retained_employees": 61,
+      "attrition_rate_pct": 10.29,
+      "avg_monthly_income": 7647.85,
+      "median_monthly_income": 4452.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "10+ Years",
+      "total_employees": 74,
+      "attrited_employees": 13,
+      "retained_employees": 61,
+      "attrition_rate_pct": 17.57,
+      "avg_monthly_income": 9309.78,
+      "median_monthly_income": 8982.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Unknown",
+      "total_employees": 2,
+      "attrited_employees": 1,
+      "retained_employees": 1,
+      "attrition_rate_pct": 50.0,
+      "avg_monthly_income": 5081.0,
+      "median_monthly_income": 5081.0,
+      "small_sample_flag": 1
+    }
+  ],
+  "by_salary_band": [
+    {
+      "group": "Low (<3000)",
+      "total_employees": 47,
+      "attrited_employees": 15,
+      "retained_employees": 32,
+      "attrition_rate_pct": 31.91,
+      "avg_monthly_income": 2518.72,
+      "median_monthly_income": 2528.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Lower-Mid (3000-5999)",
+      "total_employees": 145,
+      "attrited_employees": 38,
+      "retained_employees": 107,
+      "attrition_rate_pct": 26.21,
+      "avg_monthly_income": 4339.45,
+      "median_monthly_income": 4142.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Upper-Mid (6000-9999)",
+      "total_employees": 82,
+      "attrited_employees": 9,
+      "retained_employees": 73,
+      "attrition_rate_pct": 10.98,
+      "avg_monthly_income": 8117.4,
+      "median_monthly_income": 8358.5,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "High (10000+)",
+      "total_employees": 127,
+      "attrited_employees": 24,
+      "retained_employees": 103,
+      "attrition_rate_pct": 18.9,
+      "avg_monthly_income": 15834.78,
+      "median_monthly_income": 15882.0,
+      "small_sample_flag": 0
+    }
+  ],
+  "by_overtime": [
+    {
+      "group": "Yes",
+      "total_employees": 120,
+      "attrited_employees": 38,
+      "retained_employees": 82,
+      "attrition_rate_pct": 31.67,
+      "avg_monthly_income": 8322.06,
+      "median_monthly_income": 6545.5,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "No",
+      "total_employees": 281,
+      "attrited_employees": 48,
+      "retained_employees": 233,
+      "attrition_rate_pct": 17.08,
+      "avg_monthly_income": 8632.02,
+      "median_monthly_income": 6484.0,
+      "small_sample_flag": 0
+    }
+  ],
+  "by_gender": [
+    {
+      "group": "Male",
+      "total_employees": 240,
+      "attrited_employees": 55,
+      "retained_employees": 185,
+      "attrition_rate_pct": 22.92,
+      "avg_monthly_income": 8644.64,
+      "median_monthly_income": 6816.5,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Female",
+      "total_employees": 161,
+      "attrited_employees": 31,
+      "retained_employees": 130,
+      "attrition_rate_pct": 19.25,
+      "avg_monthly_income": 8382.17,
+      "median_monthly_income": 5782.0,
+      "small_sample_flag": 0
+    }
+  ],
+  "by_job_role": [
+    {
+      "group": "Compliance Officer",
+      "total_employees": 1,
+      "attrited_employees": 1,
+      "retained_employees": 0,
+      "attrition_rate_pct": 100.0,
+      "avg_monthly_income": 7800.0,
+      "median_monthly_income": 7800.0,
+      "small_sample_flag": 1
+    },
+    {
+      "group": "Sales Representative",
+      "total_employees": 45,
+      "attrited_employees": 17,
+      "retained_employees": 28,
+      "attrition_rate_pct": 37.78,
+      "avg_monthly_income": 3256.76,
+      "median_monthly_income": 3325.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Human Resources",
+      "total_employees": 11,
+      "attrited_employees": 3,
+      "retained_employees": 8,
+      "attrition_rate_pct": 27.27,
+      "avg_monthly_income": 4090.91,
+      "median_monthly_income": 4321.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Research Director",
+      "total_employees": 41,
+      "attrited_employees": 10,
+      "retained_employees": 31,
+      "attrition_rate_pct": 24.39,
+      "avg_monthly_income": 16975.41,
+      "median_monthly_income": 17107.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Research Scientist",
+      "total_employees": 48,
+      "attrited_employees": 11,
+      "retained_employees": 37,
+      "attrition_rate_pct": 22.92,
+      "avg_monthly_income": 4535.44,
+      "median_monthly_income": 4432.5,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Laboratory Technician",
+      "total_employees": 64,
+      "attrited_employees": 14,
+      "retained_employees": 50,
+      "attrition_rate_pct": 21.88,
+      "avg_monthly_income": 3257.58,
+      "median_monthly_income": 3295.5,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Sales Executive",
+      "total_employees": 39,
+      "attrited_employees": 8,
+      "retained_employees": 31,
+      "attrition_rate_pct": 20.51,
+      "avg_monthly_income": 6585.18,
+      "median_monthly_income": 6323.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Manager",
+      "total_employees": 57,
+      "attrited_employees": 10,
+      "retained_employees": 47,
+      "attrition_rate_pct": 17.54,
+      "avg_monthly_income": 16555.09,
+      "median_monthly_income": 16813.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Healthcare Representative",
+      "total_employees": 47,
+      "attrited_employees": 6,
+      "retained_employees": 41,
+      "attrition_rate_pct": 12.77,
+      "avg_monthly_income": 7743.49,
+      "median_monthly_income": 7760.0,
+      "small_sample_flag": 0
+    },
+    {
+      "group": "Manufacturing Director",
+      "total_employees": 48,
+      "attrited_employees": 6,
+      "retained_employees": 42,
+      "attrition_rate_pct": 12.5,
+      "avg_monthly_income": 11214.7,
+      "median_monthly_income": 10750.5,
+      "small_sample_flag": 0
+    }
+  ],
+  "manual_verification": {
+    "verified": true,
+    "manual_total_employees": 401,
+    "manual_attrited_employees": 86,
+    "manual_overall_attrition_rate_pct": 21.45,
+    "departments_checked": 4,
+    "tenure_bands_checked": 5
+  }
+}

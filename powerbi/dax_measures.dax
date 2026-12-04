@@ -1,0 +1,56 @@
+// ============================================================================
+// Project 10: Employee Attrition Analysis — Power BI DAX Measures
+// Table target: vw_powerbi_employee_star (or employee_attrition_clean)
+// ============================================================================
+
+Total Employees =
+DISTINCTCOUNT( vw_powerbi_employee_star[employee_number] )
+
+Attrited Employees =
+SUM( vw_powerbi_employee_star[attrition_flag] )
+
+Retained Employees =
+[Total Employees] - [Attrited Employees]
+
+Attrition Rate % =
+DIVIDE( [Attrited Employees], [Total Employees], 0 )
+
+Avg Monthly Income =
+AVERAGE( vw_powerbi_employee_star[monthly_income_clean] )
+
+Median Monthly Income =
+MEDIAN( vw_powerbi_employee_star[monthly_income_clean] )
+
+Avg Tenure (Years) =
+AVERAGE( vw_powerbi_employee_star[years_at_company] )
+
+OverTime Employee Share % =
+DIVIDE(
+    CALCULATE( [Total Employees], vw_powerbi_employee_star[overtime] = "Yes" ),
+    [Total Employees],
+    0
+)
+
+Missing Tenure Rows =
+SUM( vw_powerbi_employee_star[tenure_missing_flag] )
+
+Salary Outlier Rows =
+SUM( vw_powerbi_employee_star[salary_outlier_flag] )
+
+Small Sample Dept Warning =
+IF(
+    [Total Employees] < 5,
+    "Small Sample (N = " & [Total Employees] & ") — Interpret Rate Cautiously",
+    "Standard Sample (N = " & [Total Employees] & ")"
+)
+
+Tenure Sort Order =
+SWITCH(
+    SELECTEDVALUE( vw_powerbi_employee_star[tenure_band] ),
+    "0-1 Years", 1,
+    "2-5 Years", 2,
+    "6-10 Years", 3,
+    "10+ Years", 4,
+    "Unknown", 5,
+    6
+)
